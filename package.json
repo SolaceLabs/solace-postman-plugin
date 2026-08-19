@@ -18,7 +18,7 @@
     "commander": "^9.1.0",
     "fs": "0.0.1-security",
     "json-schema-faker": "^0.5.0-rcv.42",
-    "npm": "^8.5.5",
+    "npm": "^10.9.9",
     "object-traversal": "^1.0.0",
     "uuid": "^8.3.2"
   }
